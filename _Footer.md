@@ -4,5 +4,5 @@
 [Files and methods](https://github.com/MarcinKopka/todo-list-app/wiki/3.-Files-and-methods) | 
 [Bugs](https://github.com/MarcinKopka/todo-list-app/wiki/4.-Bugs-fixing) | 
 [Tests](https://github.com/MarcinKopka/todo-list-app/wiki/5.-Adding-tests) | 
-[Our Todo List App performance audit](https://github.com/MarcinKopka/todo-list-app/wiki/6.-Our-Todo-List-App-performance-audit) | 
-[Competitors Todo List Me App performance audit](https://github.com/MarcinKopka/todo-list-app/wiki/7.-Competitors-Todo-List-Me-App-performance-audit)
+[Our App audit](https://github.com/MarcinKopka/todo-list-app/wiki/6.-Our-Todo-List-App-performance-audit) | 
+[Competitors App audit](https://github.com/MarcinKopka/todo-list-app/wiki/7.-Competitors-Todo-List-Me-App-performance-audit)
