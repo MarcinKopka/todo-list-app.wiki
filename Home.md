@@ -7,4 +7,5 @@
 5. [Adding tests](https://github.com/MarcinKopka/todo-list-app/wiki/5.-Adding-tests)
 6. [Our Todo List App performance audit](https://github.com/MarcinKopka/todo-list-app/wiki/6.-Our-Todo-List-App-performance-audit)
 7. [Competitors Todo List Me App performance audit](https://github.com/MarcinKopka/todo-list-app/wiki/7.-Competitors-Todo-List-Me-App-performance-audit)
+
 Please use links in sidebar or footer to easy navigate between documentation pages.
