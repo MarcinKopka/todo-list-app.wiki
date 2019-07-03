@@ -8,4 +8,4 @@ Table of Contents
 6. [Our Todo List App performance audit](https://github.com/MarcinKopka/todo-list-app/wiki/6.-Our-Todo-List-App-performance-audit)
 7. [Competitors Todo List Me App performance audit](https://github.com/MarcinKopka/todo-list-app/wiki/7.-Competitors-Todo-List-Me-App-performance-audit)
 
-Please use sidebar or footer to navigate between documentation pages.
+Please use links in sidebar or footer to easy navigate between documentation pages.
