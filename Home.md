@@ -7,5 +7,3 @@ Table of Contents
 5. Adding tests
 6. Our TodoListApp performance audit
 7. Competitors TodoListMe performance audit
-
-1. A
