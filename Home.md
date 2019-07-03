@@ -5,5 +5,5 @@ Table of Contents
 3. Files and methods
 4. Bugs fixing
 5. Adding tests
-6. Our TodoListApp performance audit
-7. Competitors TodoListMe performance audit
+6. Our Todo List App performance audit
+7. Competitors Todo List Me App performance audit
