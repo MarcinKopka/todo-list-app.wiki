@@ -1,6 +1,6 @@
 [Home](https://github.com/MarcinKopka/todo-list-app/wiki) | 
 [Introduction](https://github.com/MarcinKopka/todo-list-app/wiki/1.-Introduction) | 
-[How it works](https://github.com/MarcinKopka/todo-list-app/wiki/2.-How-it-works) | 
+[How to use](https://github.com/MarcinKopka/todo-list-app/wiki/2.-How-to-use) | 
 [Files and methods](https://github.com/MarcinKopka/todo-list-app/wiki/3.-Files-and-methods) | 
 [Bugs](https://github.com/MarcinKopka/todo-list-app/wiki/4.-Bugs-fixing) | 
 [Tests](https://github.com/MarcinKopka/todo-list-app/wiki/5.-Adding-tests) | 
