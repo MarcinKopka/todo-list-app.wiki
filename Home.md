@@ -1,6 +1,6 @@
 ## Welcome to the todo-list-app technical documentation.
 Table of Contents
-1. Introduction
+[1. Introduction](https://github.com/MarcinKopka/todo-list-app/wiki/1.-Introduction)
 2. How it works
 3. Files and methods
 4. Bugs fixing
