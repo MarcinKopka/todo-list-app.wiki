@@ -2,7 +2,7 @@
 ### Table of Contents
 1. [Introduction](https://github.com/MarcinKopka/todo-list-app/wiki/1.-Introduction)
 2. [How to use](https://github.com/MarcinKopka/todo-list-app/wiki/2.-How-to-use)
-3. [Files and methods](https://github.com/MarcinKopka/todo-list-app/wiki/3.-Files-and-methods)
+3. [How it works (technically)](https://github.com/MarcinKopka/todo-list-app/wiki/3.-How-it-works-(technically))
 4. [Bugs fixing](https://github.com/MarcinKopka/todo-list-app/wiki/4.-Bugs-fixing)
 5. [Adding tests](https://github.com/MarcinKopka/todo-list-app/wiki/5.-Adding-tests)
 6. [Our Todo List App performance audit](https://github.com/MarcinKopka/todo-list-app/wiki/6.-Our-Todo-List-App-performance-audit)
